@@ -21,11 +21,6 @@ exports
 </ul></dd>
 </dl>
 </div>
-<h3 class="subsection-title">Classes</h3>
-<dl>
-<dt><a href="exports.PromisePool.html">PromisePool</a></dt>
-<dd></dd>
-</dl>
 <h3 class="subsection-title">Members</h3>
 <dl>
 <dt>
@@ -41,7 +36,25 @@ exports
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js#L10">lineno 10</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js#L15">lineno 15</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="PromisePool"><span class="type-signature">&lt;static> </span>PromisePool<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>The resource pooling class.</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js#L8">lineno 8</a>
 </li>
 </ul></dd>
 </dl>
