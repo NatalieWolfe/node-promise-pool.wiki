@@ -1,25 +1,16 @@
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
-<h1 class="page-title">Global</h1>
+<h1 class="page-title">Namespace: exports
+The items exported by the `generic-promise-pool` package.</h1>
 <section>
 <header>
 <h2>
+exports
+The items exported by the `generic-promise-pool` package.
 </h2>
 </header>
 <article>
 <div class="container-overview">
-<dl class="details">
-</dl>
-</div>
-<h3 class="subsection-title">Members</h3>
-<dl>
-<dt>
-<h4 class="name" id="create"><span class="type-signature"></span>create<span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Creates a new resource pool.</p>
-</div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
@@ -30,8 +21,7 @@
 </li>
 </ul></dd>
 </dl>
-</dd>
-</dl>
+</div>
 </article>
 </section>
 </div>
