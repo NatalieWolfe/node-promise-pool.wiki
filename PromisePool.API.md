@@ -40,9 +40,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L16">lineno 16</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L16">lineno 16</a>
 </li>
 </ul></dd>
 </dl>
@@ -72,9 +72,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L576">lineno 576</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L576">lineno 576</a>
 </li>
 </ul></dd>
 </dl>
@@ -96,9 +96,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L554">lineno 554</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L554">lineno 554</a>
 </li>
 </ul></dd>
 </dl>
@@ -120,9 +120,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L598">lineno 598</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L598">lineno 598</a>
 </li>
 </ul></dd>
 </dl>
@@ -144,9 +144,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L609">lineno 609</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L609">lineno 609</a>
 </li>
 </ul></dd>
 </dl>
@@ -168,9 +168,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L565">lineno 565</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L565">lineno 565</a>
 </li>
 </ul></dd>
 </dl>
@@ -192,9 +192,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L587">lineno 587</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L587">lineno 587</a>
 </li>
 </ul></dd>
 </dl>
@@ -213,9 +213,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L214">lineno 214</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L214">lineno 214</a>
 </li>
 </ul></dd>
 </dl>
@@ -231,9 +231,9 @@ PromisePool
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L193">lineno 193</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L193">lineno 193</a>
 </li>
 </ul></dd>
 </dl>
@@ -280,9 +280,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L181">lineno 181</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L181">lineno 181</a>
 </li>
 </ul></dd>
 </dl>
@@ -324,9 +324,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L347">lineno 347</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L347">lineno 347</a>
 </li>
 </ul></dd>
 </dl>
@@ -354,9 +354,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L232">lineno 232</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L232">lineno 232</a>
 </li>
 </ul></dd>
 </dl>
@@ -373,9 +373,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L279">lineno 279</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L279">lineno 279</a>
 </li>
 </ul></dd>
 </dl>
@@ -419,9 +419,9 @@ there are no available resources. Lower numbers mean higher priority.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L368">lineno 368</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L368">lineno 368</a>
 </li>
 </ul></dd>
 </dl>
@@ -470,9 +470,9 @@ will also be called.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L444">lineno 444</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L444">lineno 444</a>
 </li>
 </ul></dd>
 </dl>
@@ -494,9 +494,9 @@ resources in the pool, but replace them with newly created resources up to the s
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L513">lineno 513</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L513">lineno 513</a>
 </li>
 </ul></dd>
 </dl>
@@ -525,9 +525,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L464">lineno 464</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L464">lineno 464</a>
 </li>
 </ul></dd>
 </dl>
@@ -582,9 +582,9 @@ there are no available resources. Lower numbers mean higher priority.</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L541">lineno 541</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L541">lineno 541</a>
 </li>
 </ul></dd>
 </dl>
@@ -631,9 +631,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L405">lineno 405</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L405">lineno 405</a>
 </li>
 </ul></dd>
 </dl>
@@ -668,9 +668,9 @@ Type
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L63">lineno 63</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L63">lineno 63</a>
 </li>
 </ul></dd>
 </dl>
