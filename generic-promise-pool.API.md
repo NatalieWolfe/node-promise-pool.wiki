@@ -25,10 +25,10 @@ generic-promise-pool
 <dt><a href="generic-promise-pool.PromisePool.html">PromisePool</a></dt>
 <dd></dd>
 </dl>
-<h3 class="subsection-title">Methods</h3>
+<h3 class="subsection-title">Members</h3>
 <dl>
 <dt>
-<h4 class="name" id="exports.create"><span class="type-signature">&lt;static> </span>exports.create<span class="signature">()</span><span class="type-signature"> &rarr; {<a href="PromisePool.html">PromisePool</a>}</span></h4>
+<h4 class="name" id="create"><span class="type-signature">&lt;static> </span>create<span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -40,21 +40,9 @@ generic-promise-pool
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js#L15">lineno 15</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js#L8">lineno 8</a>
 </li>
 </ul></dd>
-</dl>
-<h5>Returns:</h5>
-<div class="param-desc">
-<p>A new promise pool.</p>
-</div>
-<dl>
-<dt>
-Type
-</dt>
-<dd>
-<span class="param-type"><a href="PromisePool.html">PromisePool</a></span>
-</dd>
 </dl>
 </dd>
 </dl>
