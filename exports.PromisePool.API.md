@@ -4,6 +4,7 @@
 <section>
 <header>
 <h2>
+<span class="ancestors"><a href="exports.html">exports</a>.</span>
 PromisePool
 </h2>
 <div class="class-description"><p>A resource pooling class with a promise-based API.</p></div>
