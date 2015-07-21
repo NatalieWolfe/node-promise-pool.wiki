@@ -28,7 +28,7 @@
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L213">lineno 213</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L214">lineno 214</a>
 </li>
 </ul></dd>
 </dl>
@@ -48,7 +48,7 @@
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L296">lineno 296</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L297">lineno 297</a>
 </li>
 </ul></dd>
 </dl>
@@ -68,7 +68,7 @@
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L192">lineno 192</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L193">lineno 193</a>
 </li>
 </ul></dd>
 </dl>
@@ -83,43 +83,6 @@ Type
 <dd>
 <span class="param-type">Promise</span>
 </dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="_logger"><span class="type-signature">&lt;private> </span>_logger<span class="signature">(str)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Default logging method, just logs to <code>console.log</code>.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>str</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
-<span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L180">lineno 180</a>
-</li>
-</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -161,7 +124,7 @@ Type
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L345">lineno 345</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L346">lineno 346</a>
 </li>
 </ul></dd>
 </dl>
@@ -193,7 +156,7 @@ Type
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L231">lineno 231</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L232">lineno 232</a>
 </li>
 </ul></dd>
 </dl>
@@ -214,7 +177,7 @@ Type
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L278">lineno 278</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L279">lineno 279</a>
 </li>
 </ul></dd>
 </dl>

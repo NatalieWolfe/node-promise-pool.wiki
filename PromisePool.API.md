@@ -74,7 +74,7 @@ PromisePool
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L574">lineno 574</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L575">lineno 575</a>
 </li>
 </ul></dd>
 </dl>
@@ -98,7 +98,7 @@ PromisePool
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L552">lineno 552</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L553">lineno 553</a>
 </li>
 </ul></dd>
 </dl>
@@ -122,7 +122,7 @@ PromisePool
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L596">lineno 596</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L597">lineno 597</a>
 </li>
 </ul></dd>
 </dl>
@@ -146,7 +146,7 @@ PromisePool
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L607">lineno 607</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L608">lineno 608</a>
 </li>
 </ul></dd>
 </dl>
@@ -170,7 +170,7 @@ PromisePool
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L563">lineno 563</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L564">lineno 564</a>
 </li>
 </ul></dd>
 </dl>
@@ -194,7 +194,7 @@ PromisePool
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L585">lineno 585</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L586">lineno 586</a>
 </li>
 </ul></dd>
 </dl>
@@ -202,6 +202,43 @@ PromisePool
 </dl>
 <h3 class="subsection-title">Methods</h3>
 <dl>
+<dt>
+<h4 class="name" id="_logger"><span class="type-signature">&lt;private, static> </span>_logger<span class="signature">(str)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Default logging method, just logs to <code>console.log</code>.</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>str</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
+<span>, </span>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L181">lineno 181</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
 <dt>
 <h4 class="name" id="acquire"><span class="type-signature"></span>acquire<span class="signature">(callback, priority)</span><span class="type-signature"> &rarr; {Promise.&lt;*>}</span></h4>
 </dt>
@@ -243,7 +280,7 @@ there are no available resources. Lower numbers mean higher priority.</p></td>
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L366">lineno 366</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L367">lineno 367</a>
 </li>
 </ul></dd>
 </dl>
@@ -294,7 +331,7 @@ will also be called.</p>
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L442">lineno 442</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L443">lineno 443</a>
 </li>
 </ul></dd>
 </dl>
@@ -318,7 +355,7 @@ resources in the pool, but replace them with newly created resources up to the s
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L511">lineno 511</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L512">lineno 512</a>
 </li>
 </ul></dd>
 </dl>
@@ -349,7 +386,7 @@ Type
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L462">lineno 462</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L463">lineno 463</a>
 </li>
 </ul></dd>
 </dl>
@@ -406,7 +443,7 @@ there are no available resources. Lower numbers mean higher priority.</p></td>
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L539">lineno 539</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L540">lineno 540</a>
 </li>
 </ul></dd>
 </dl>
@@ -455,7 +492,7 @@ Type
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js">PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L403">lineno 403</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/PromisePool.js#L404">lineno 404</a>
 </li>
 </ul></dd>
 </dl>
