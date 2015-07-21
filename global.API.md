@@ -1,34 +1,20 @@
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
-<h1 class="page-title">Namespace: generic-promise-pool</h1>
+<h1 class="page-title">Global</h1>
 <section>
 <header>
 <h2>
-generic-promise-pool
 </h2>
 </header>
 <article>
 <div class="container-overview">
 <dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js#L4">lineno 4</a>
-</li>
-</ul></dd>
 </dl>
 </div>
-<h3 class="subsection-title">Classes</h3>
-<dl>
-<dt><a href="generic-promise-pool.PromisePool.html">PromisePool</a></dt>
-<dd></dd>
-</dl>
 <h3 class="subsection-title">Members</h3>
 <dl>
 <dt>
-<h4 class="name" id="create"><span class="type-signature">&lt;static> </span>create<span class="type-signature"></span></h4>
+<h4 class="name" id="create"><span class="type-signature"></span>create<span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -40,7 +26,7 @@ generic-promise-pool
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js">index.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js#L8">lineno 8</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/index.js#L4">lineno 4</a>
 </li>
 </ul></dd>
 </dl>

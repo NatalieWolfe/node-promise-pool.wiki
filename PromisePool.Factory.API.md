@@ -4,6 +4,7 @@
 <section>
 <header>
 <h2>
+<span class="ancestors"><a href="PromisePool.html">PromisePool</a>.</span>
 Factory
 </h2>
 </header>
@@ -130,7 +131,7 @@ milliseconds. Defaults to true.</p></td>
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L120">lineno 120</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L119">lineno 119</a>
 </li>
 </ul></dd>
 </dl>
@@ -147,7 +148,7 @@ milliseconds. Defaults to true.</p></td>
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L77">lineno 77</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L76">lineno 76</a>
 </li>
 </ul></dd>
 </dl>
@@ -193,7 +194,7 @@ Type
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L86">lineno 86</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L85">lineno 85</a>
 </li>
 </ul></dd>
 </dl>
@@ -247,7 +248,7 @@ Type
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L108">lineno 108</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L107">lineno 107</a>
 </li>
 </ul></dd>
 </dl>
@@ -281,7 +282,7 @@ Type
 <li>
 <a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js">lib/PromisePool.js</a>
 <span>, </span>
-<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L98">lineno 98</a>
+<a href="https://github.com/NatalieWolfe/node-promise-pool/blob/master/lib/PromisePool.js#L97">lineno 97</a>
 </li>
 </ul></dd>
 </dl>
